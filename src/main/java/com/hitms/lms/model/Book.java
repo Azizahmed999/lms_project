@@ -33,6 +33,17 @@ public class Book extends LibraryItem {
     }
 
     /**
+     * Creates a book with its title and item id, with one copy available.
+     * Used by the Lab 08 factory, which creates items by type name.
+     *
+     * @param title book title
+     * @param itemId unique id of the book, for example "B-001"
+     */
+    public Book(String title, String itemId) {
+        this(title, itemId, 1);
+    }
+
+    /**
      * Books may be borrowed for two weeks.
      *
      * @return loan period of a book, in days
