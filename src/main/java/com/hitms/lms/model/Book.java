@@ -1,10 +1,11 @@
 package com.hitms.lms.model;
 
 /**
- * Lab 03 LMS model, extended in Lab 07 - one book in the library.
+ * One book in the library.
  *
- * <p>Since Lab 07 a Book is a {@link LibraryItem}: it inherits the title and
- * item id from the abstract base class and provides its own loan period.
+ * <p>A Book is a {@link LibraryItem}: it inherits the title and item id
+ * from the abstract base class, adds a copy count, and provides its own
+ * loan period of 14 days. (Model from Lab 03, extended in Lab 07.)
  */
 public class Book extends LibraryItem {
     private int availableCopies;
@@ -46,17 +47,27 @@ public class Book extends LibraryItem {
     /**
      * Books may be borrowed for two weeks.
      *
-     * @return loan period of a book, in days
+     * @return loan period of a book: 14 days
      */
     @Override
     public int getLoanPeriodDays() {
         return 14;
     }
 
+    /**
+     * Returns how many copies of this book can currently be issued.
+     *
+     * @return copies available to issue
+     */
     public int getAvailableCopies() {
         return availableCopies;
     }
 
+    /**
+     * Sets how many copies of this book can currently be issued.
+     *
+     * @param availableCopies copies available to issue
+     */
     public void setAvailableCopies(int availableCopies) {
         this.availableCopies = availableCopies;
     }

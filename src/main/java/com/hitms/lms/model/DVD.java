@@ -1,9 +1,10 @@
 package com.hitms.lms.model;
 
 /**
- * Lab 07 - a DVD in the library catalogue.
+ * A DVD in the library catalogue.
  *
- * <p>A DVD is a {@link LibraryItem} with a shorter loan period than a book.
+ * <p>A DVD is a {@link LibraryItem} with a loan period of 7 days,
+ * shorter than a book. Added in Lab 07.
  */
 public class DVD extends LibraryItem {
 
@@ -20,7 +21,7 @@ public class DVD extends LibraryItem {
     /**
      * DVDs may be borrowed for one week.
      *
-     * @return loan period of a DVD, in days
+     * @return loan period of a DVD: 7 days
      */
     @Override
     public int getLoanPeriodDays() {

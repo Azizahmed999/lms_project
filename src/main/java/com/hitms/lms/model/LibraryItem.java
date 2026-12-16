@@ -1,12 +1,13 @@
 package com.hitms.lms.model;
 
 /**
- * Lab 07 - abstract base class for every item the library lends.
+ * Abstract base class for every item the library lends.
  *
  * <p>Book, DVD and Magazine all share a title and an item id, but each type
  * has its own loan period. That difference is expressed with the abstract
- * method {@link #getLoanPeriodDays()}, which every subclass must implement.
- * Because this class is abstract, it cannot be instantiated directly.
+ * method {@link #getLoanPeriodDays()}, which every subclass must implement
+ * (Book 14 days, DVD 7 days, Magazine 3 days). Because this class is
+ * abstract, it cannot be instantiated directly. Added in Lab 07.
  */
 public abstract class LibraryItem {
     protected final String title;

@@ -66,7 +66,9 @@ public class LibraryService {
     }
 
     /**
-     * Issues one copy of a book if a copy is available (Lab 03/04 version).
+     * Legacy overload kept for the Lab 03/04 demos: issues one copy from a
+     * caller-supplied copy count instead of the catalogue. New code should
+     * use {@link #issueBook(String)}, which updates the catalogue itself.
      *
      * @param availableCopies copies currently available
      * @param title title of the book
@@ -81,7 +83,8 @@ public class LibraryService {
     }
 
     /**
-     * Finds a member by id (Lab 05 branch demo - sample data only).
+     * Finds a member by id. Sample data only: id 1 is Aziz Ahmed and every
+     * other id returns null; there is no member database yet.
      *
      * @param id member id to find
      * @return the member, or null when the id is unknown
@@ -94,7 +97,8 @@ public class LibraryService {
     }
 
     /**
-     * Finds a member by name (added on feature/add-member-lookup).
+     * Finds a member by name. Sample data only: "Aziz Ahmed" is the only
+     * known member and every other name returns null.
      *
      * @param name member name to find
      * @return the member, or null when the name is unknown

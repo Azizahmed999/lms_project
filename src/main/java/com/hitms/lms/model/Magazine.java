@@ -1,10 +1,10 @@
 package com.hitms.lms.model;
 
 /**
- * Lab 07 - a magazine in the library catalogue.
+ * A magazine in the library catalogue.
  *
  * <p>A magazine is a {@link LibraryItem} with the shortest loan period,
- * because new issues arrive frequently.
+ * 3 days, because new issues arrive frequently. Added in Lab 07.
  */
 public class Magazine extends LibraryItem {
 
@@ -21,7 +21,7 @@ public class Magazine extends LibraryItem {
     /**
      * Magazines may be borrowed for three days.
      *
-     * @return loan period of a magazine, in days
+     * @return loan period of a magazine: 3 days
      */
     @Override
     public int getLoanPeriodDays() {
