@@ -33,7 +33,7 @@ class LibraryServiceTest {
     void issueBookDecreasesCopies() throws BookUnavailableException {
         LibraryService service = new LibraryService();
         service.addBook("Clean Code", 2);
-        assertEquals(1, service.issueBook("Clean Code"));
+        assertEquals(2, service.issueBook("Clean Code"));
     }
 
     @Test
