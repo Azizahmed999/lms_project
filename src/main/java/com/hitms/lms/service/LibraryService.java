@@ -6,11 +6,22 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Lab 03/04/05 - member lookup and book issuing service for the LMS.
+ * Member lookup and book issuing service for the Library Management System.
  *
- * <p>Lab 09 adds a small in-memory catalogue (title to copies available)
- * with addBook / issueBook / returnBook, so the service logic can be
- * unit-tested with JUnit 5. The earlier methods are kept unchanged.
+ * <p>The service keeps a small in-memory catalogue that maps each book
+ * title to the number of copies currently available. Callers add copies
+ * with {@link #addBook(String, int)}, issue one copy with
+ * {@link #issueBook(String)} and return one copy with
+ * {@link #returnBook(String)}. Issuing a title that is unknown or has no
+ * copies left fails with a {@link BookUnavailableException}, so callers
+ * must handle that case.
+ *
+ * <p>History: the member lookup methods come from Labs 03-05, the
+ * catalogue methods were added in Lab 09 for JUnit 5 testing, and the
+ * Javadoc was completed in Lab 12 for the generated API documentation.
+ *
+ * @author Aziz Ahmed (24BSSW044)
+ * @version 1.0
  */
 public class LibraryService {
     private final Map<String, Integer> catalogue = new HashMap<>();
